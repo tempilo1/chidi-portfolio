@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://chidi-portfolio.templespark.workers.dev/sitemap.xml
+Sitemap: https://templechidi.com/sitemap.xml
